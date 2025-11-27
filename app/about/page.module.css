@@ -1,0 +1,60 @@
+.aboutPage {
+  padding: 100px 0;
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.aboutContent {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.aboutImage {
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  height: auto;
+}
+
+.aboutText {
+  line-height: 1.8;
+}
+
+.aboutText h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+.aboutText h3 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.aboutText p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 968px) {
+  .aboutContent {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .aboutImage {
+    order: -1;
+  }
+}
+
